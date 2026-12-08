@@ -1011,11 +1011,11 @@ transition: width 1.2s ease-out;
     from{ width: 0; }
 }
 
-.section4-text-barra:nth-child(2){ --valor: 75%; }
+.section4-text-barra:nth-child(2){ --valor: 100%; }
 .section4-text-barra:nth-child(3){ --valor: 100%; }
-.section4-text-barra:nth-child(4){ --valor: 70%; }
-.section4-text-barra:nth-child(5){ --valor: 85%; }
-.section4-text-barra:nth-child(6){ --valor: 60%; }
+.section4-text-barra:nth-child(4){ --valor: 100%; }
+.section4-text-barra:nth-child(5){ --valor: 100%; }
+.section4-text-barra:nth-child(6){ --valor: 100%; }
 
 /* ==============================
    TABLET (501px - 1000px)
